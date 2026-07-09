@@ -1,0 +1,7 @@
+fastapi==0.110.1
+uvicorn==0.25.0
+python-dotenv==1.0.1
+python-telegram-bot==21.6
+motor==3.3.1
+pymongo==4.6.3
+qrcode[pil]==7.4.2
